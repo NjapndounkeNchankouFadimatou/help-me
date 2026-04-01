@@ -1,0 +1,25 @@
+*{
+    margin:0;
+    padding:0;
+    border:0;
+    box-sizing: border-box;
+}
+html{
+    font-size:10px;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+}
+
+img{
+  width: 1.87rem; 
+  height: 1.87rem; 
+}
+
+button{
+    width: 10.6rem;
+    height: 4.4rem;
+}
+

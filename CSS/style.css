@@ -1,0 +1,129 @@
+header{
+    height: 10.0rem;
+    margin-bottom: 1.0rem;
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 10.0rem;
+}
+
+nav{
+    display: flex;
+    width: 65.2rem;
+    margin-block: 2.6rem;
+    margin-left: 4.0rem;
+   
+
+}
+
+nav ul{
+    display: flex;
+    gap: 2.4rem;
+    justify-content:center;
+    align-items: center;
+     
+}
+
+nav ul li{
+    list-style: none;
+   font-family:Open Sans;
+   font-weight: 600;
+   font-style: SemiBold;
+   font-size: 1.6rem;
+   line-height: 4.8rem;
+   letter-spacing: -2%;
+   color:#404040CC; 
+}
+
+#help{
+   font-family:Source Sans Pro ;
+   font-weight: 600;
+   font-style: SemiBold;
+   font-size: 3.28rem;
+   line-height: 100%;
+   margin-block: 3.0rem;
+   color: #952A2A; 
+}
+
+#search{
+    margin-block: 3.8rem;
+    margin-right: 10.0rem;
+}
+
+button{
+    background-color: #952A2A;
+    border-radius: 0.5rem;
+    padding: 1.2rem 2.4rem 1.2rem 2.4rem;
+    margin-block: 2.8rem;
+    color: white;
+    font-family:Source Sans Pro ;
+   font-weight: 600;
+   font-style: SemiBold;
+   font-size: 1.6rem;
+   line-height: 2.0rem;
+}
+
+
+aside{
+    display: flex;
+    flex-direction: column;
+}
+
+#big{
+    font-family:Poppins ;
+   font-weight: 700;
+   font-style: Bold;
+   font-size: 6.0rem;
+   line-height: 100%;
+}
+
+#small{
+    font-family: Source Sans Pro;
+   font-weight: 400;
+   font-style:Regular;
+   font-size: 2.4rem;
+   line-height: 100%;
+   margin-top: 3.0rem;
+}
+
+#hero{
+    display: flex;
+}
+#second{
+    background-color: #952A2A;
+    border-radius: 0.5rem;
+    padding: 1.2rem 2.4rem 1.2rem 2.4rem;
+    margin-block: 2.8rem;
+    color: white;
+    font-family:Source Sans Pro ;
+   font-weight: 600;
+   font-style: SemiBold;
+   font-size: 1.6rem;
+   line-height: 2.0rem;
+}
+
+footer{
+    display: flex;
+    justify-content: space-around;
+}
+
+.try{
+    display: flex;
+    justify-content: space-around
+    ;
+}
+
+.images >img{
+    width: 43.1rem;
+    height: 50.8rem;
+}
+
+.images{
+    position:relative;
+}
+
+#second-img{
+    position: absolute;
+    top:4.0rem;
+    right: 4.0rem;
+}
+
